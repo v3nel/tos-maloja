@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <title>Maloja</title>
+  <rect x="48" y="48" width="416" height="416" rx="96" fill="#7C3AED"/>
+  <circle cx="256" cy="256" r="132" fill="#F5F3FF"/>
+  <circle cx="256" cy="256" r="52" fill="#7C3AED"/>
+  <circle cx="256" cy="256" r="12" fill="#F5F3FF"/>
+  <path d="M170 256a86 86 0 0 1 86-86" stroke="#C4B5FD" stroke-width="12" stroke-linecap="round"/>
+  <path d="M342 256a86 86 0 0 1-86 86" stroke="#C4B5FD" stroke-width="12" stroke-linecap="round"/>
+</svg>

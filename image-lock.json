@@ -1,0 +1,31 @@
+{
+  "app_id": "maloja",
+  "repository": "krateng/maloja",
+  "tag": "3.2.12",
+  "version": "3.2.12",
+  "revision": "",
+  "license": "GPL-3.0",
+  "copyright": "Copyright Maloja contributors",
+  "support_url": "https://github.com/krateng/maloja/issues",
+  "user": "1000:1000",
+  "ui": true,
+  "healthcheck": true,
+  "host_ports": [
+    18099
+  ],
+  "container_port": 42010,
+  "index_digest": "sha256:ee3898b0b4e820a3153a27e08fa8e4a6d697b6d1b54b28339c57912942e59a40",
+  "resolved_on": "2026-12-10",
+  "registry": "https://registry-1.docker.io/v2/krateng/maloja/manifests/3.2.12",
+  "notes": "Each TOS package pins the architecture-specific OCI image manifest, not the multi-arch index. The image has no USER and starts an s6-overlay init as root (verified: as 1000:1000 it stops with 's6-overlay: /run belongs to uid 0 ... lacking the privileges', and with a tmpfs /run it fails on 's6-applyuidgid ... supplementary group list'). The Compose therefore bypasses the init and runs the same command the init service runs, /venv/bin/python -m maloja run, as 1000:1000. MALOJA_HOST=0.0.0.0 is required because Maloja binds IPv6 by default and fails where IPv6 is disabled (verified). HOME=/tmp because the user has no home.",
+  "platforms": {
+    "x86_64": {
+      "oci_architecture": "amd64",
+      "manifest_digest": "sha256:63ae7c5e8d1424d25eadc74e84a4e3a0e57989b97da8f6909e8ddbe8fc643bc2"
+    },
+    "aarch64": {
+      "oci_architecture": "arm64",
+      "manifest_digest": "sha256:91f80ca61d6d0929eb5ee201de0a8905d63a2d45a2093c71cf697ca4659418dc"
+    }
+  }
+}

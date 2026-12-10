@@ -1,0 +1,16 @@
+This repository packages Maloja for TerraMaster TOS 7. The packaging itself —
+Compose templates, language file, icon, build scripts and README — is
+Copyright (c) 2026 Venel and is distributed under the MIT License in the file
+LICENSE.
+
+Maloja, the application this package installs, is Copyright Maloja contributors
+and is distributed under the GPL-3.0 license:
+https://github.com/krateng/maloja/blob/master/LICENSE
+
+This repository does not vendor the application. Each TOS package pulls
+krateng/maloja:3.2.12 from Docker Hub by a per-architecture SHA-256 digest
+recorded in image-lock.json.
+
+The icon in package/common/maloja.svg is an original mark drawn for this TOS
+listing. It is not the upstream Maloja logo. It is covered by the MIT
+License of this repository.

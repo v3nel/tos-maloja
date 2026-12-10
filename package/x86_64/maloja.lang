@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja 是自托管的音乐 scrobble 服务器，保存你自己的收听历史和统计数据，数据来自播放器和兼容 Last.fm 的 scrobbler。 开源软件，采用 GPL-3.0 许可证。 支持： https://github.com/krateng/maloja/issues"
+release_note = "1. 首次提供 Maloja 3.2.12 的 TOS 7 软件包，镜像已用 SHA-256 固定。</br>2. 网页界面：http://<NAS-IP>:18099"
+important = "任何能访问该端口的人都能查看统计数据。对外开放前，请在 Maloja 设置中设置管理员密码和 API 密钥。请备份数据目录。 网页界面：http://<NAS-IP>:18099 需要 DockerEngine。以非 root 用户（UID 1000）运行。 Copyright (c) Maloja contributors."
+
+[zh-hk]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja 是自行託管的音樂 scrobble 伺服器，保存你自己的收聽歷史和統計資料，資料來自播放器和相容 Last.fm 的 scrobbler。 開源軟件，採用 GPL-3.0 授權條款。 支援： https://github.com/krateng/maloja/issues"
+release_note = "1. 首次提供 Maloja 3.2.12 的 TOS 7 軟件包，映像已以 SHA-256 固定。</br>2. 網頁介面：http://<NAS-IP>:18099"
+important = "任何能存取該連接埠的人都能查看統計資料。對外開放前，請在 Maloja 設定中設定管理員密碼和 API 金鑰。請備份資料目錄。 網頁介面：http://<NAS-IP>:18099 需要 DockerEngine。以非 root 使用者（UID 1000）執行。 Copyright (c) Maloja contributors."
+
+[en-us]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. Open source software, GPL-3.0 license. Support: https://github.com/krateng/maloja/issues"
+release_note = "1. First TOS 7 package of Maloja 3.2.12, image pinned by SHA-256.</br>2. Web interface: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. Web interface: http://<NAS-IP>:18099 Requires DockerEngine. Runs as non-root user 1000. Copyright (c) Maloja contributors."
+
+[ko-kr]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja는 자체 호스팅 음악 스크로블 서버로, 플레이어와 Last.fm 호환 스크로블러가 보낸 내 청취 기록과 통계를 보관합니다. 오픈 소스 소프트웨어, GPL-3.0 라이선스. 지원: https://github.com/krateng/maloja/issues"
+release_note = "1. Maloja 3.2.12의 첫 TOS 7 패키지이며 이미지는 SHA-256으로 고정되어 있습니다.</br>2. 웹 인터페이스: http://<NAS-IP>:18099"
+important = "포트에 접근할 수 있는 누구나 통계를 볼 수 있습니다. 외부에 공개하기 전에 Maloja 설정에서 관리자 비밀번호와 API 키를 설정하세요. 데이터 폴더를 백업하세요. 웹 인터페이스: http://<NAS-IP>:18099 DockerEngine이 필요합니다. root가 아닌 사용자(UID 1000)로 실행됩니다. Copyright (c) Maloja contributors."
+
+[ja-jp]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja は、セルフホスト型の音楽スクロブルサーバーです。プレーヤーや Last.fm 互換のスクロブラーから送られる自分の再生履歴と統計を保管します。 オープンソースソフトウェア、GPL-3.0 ライセンス。 サポート： https://github.com/krateng/maloja/issues"
+release_note = "1. Maloja 3.2.12 の最初の TOS 7 パッケージです。イメージは SHA-256 で固定されています。</br>2. Web インターフェース：http://<NAS-IP>:18099"
+important = "ポートに接続できる人なら誰でも統計を閲覧できます。公開する前に Maloja の設定で管理者パスワードと API キーを設定してください。データフォルダーをバックアップしてください。 Web インターフェース：http://<NAS-IP>:18099 DockerEngine が必要です。非 root ユーザー（UID 1000）で実行されます。 Copyright (c) Maloja contributors."
+
+[de-de]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja ist ein selbst gehosteter Musik-Scrobble-Server. Er speichert Ihren eigenen Hörverlauf und Ihre Statistiken, gespeist von Ihren Playern und Last.fm-kompatiblen Scrobblern. Open-Source-Software, Lizenz GPL-3.0. Support: https://github.com/krateng/maloja/issues"
+release_note = "1. Erstes TOS-7-Paket für Maloja 3.2.12, Image per SHA-256 fixiert.</br>2. Weboberfläche: http://<NAS-IP>:18099"
+important = "Die Statistiken sind für jeden lesbar, der den Port erreicht. Setzen Sie vor einer Freigabe in den Maloja-Einstellungen ein Admin-Passwort und API-Schlüssel. Sichern Sie den Datenordner. Weboberfläche: http://<NAS-IP>:18099 Benötigt DockerEngine. Läuft als Nicht-root-Benutzer 1000. Copyright (c) Maloja contributors."
+
+[fr-fr]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja est un serveur de scrobbles musicaux auto-hébergé. Il conserve votre propre historique d'écoute et vos statistiques, alimentés par vos lecteurs et des scrobblers compatibles Last.fm. Logiciel libre, licence GPL-3.0. Assistance : https://github.com/krateng/maloja/issues"
+release_note = "1. Premier paquet TOS 7 de Maloja 3.2.12, image épinglée par SHA-256.</br>2. Interface web : http://<NAS-IP>:18099"
+important = "Les statistiques sont lisibles par toute personne qui atteint le port. Définissez un mot de passe administrateur et des clés d'API dans les réglages de Maloja avant de l'exposer. Sauvegardez le dossier de données. Interface web : http://<NAS-IP>:18099 Nécessite DockerEngine. Fonctionne avec l'utilisateur non root 1000. Copyright (c) Maloja contributors."
+
+[it-it]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja è un server di scrobble musicali self-hosted. Conserva la tua cronologia di ascolto e le statistiche, alimentate dai tuoi lettori e da scrobbler compatibili con Last.fm. Software open source, licenza GPL-3.0. Supporto: https://github.com/krateng/maloja/issues"
+release_note = "1. Primo pacchetto TOS 7 di Maloja 3.2.12, immagine fissata con SHA-256.</br>2. Interfaccia web: http://<NAS-IP>:18099"
+important = "Le statistiche sono leggibili da chiunque raggiunga la porta. Imposta una password di amministratore e le chiavi API nelle impostazioni di Maloja prima di esporlo. Esegui il backup della cartella dati. Interfaccia web: http://<NAS-IP>:18099 Richiede DockerEngine. Viene eseguito come utente non root 1000. Copyright (c) Maloja contributors."
+
+[es-es]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja es un servidor de scrobbles musicales autoalojado. Guarda tu propio historial de escucha y tus estadísticas, alimentados por tus reproductores y por scrobblers compatibles con Last.fm. Software de código abierto, licencia GPL-3.0. Soporte: https://github.com/krateng/maloja/issues"
+release_note = "1. Primer paquete TOS 7 de Maloja 3.2.12, imagen fijada con SHA-256.</br>2. Interfaz web: http://<NAS-IP>:18099"
+important = "Las estadísticas son legibles para cualquiera que alcance el puerto. Define una contraseña de administrador y claves de API en los ajustes de Maloja antes de exponerlo. Haz copia de seguridad de la carpeta de datos. Interfaz web: http://<NAS-IP>:18099 Requiere DockerEngine. Se ejecuta como usuario no root 1000. Copyright (c) Maloja contributors."
+
+[hu-hu]
+name = "Maloja"
+auth = "Venel"
+descript = "A Maloja saját üzemeltetésű zenei scrobble-kiszolgáló. A saját hallgatási előzményeit és statisztikáit őrzi, a lejátszók és a Last.fm-kompatibilis scrobblerek adataival. Nyílt forráskódú szoftver, GPL-3.0 licenc. Támogatás: https://github.com/krateng/maloja/issues"
+release_note = "1. A(z) Maloja 3.2.12 első TOS 7 csomagja, a kép SHA-256 azonosítóval rögzítve.</br>2. Webes felület: http://<NAS-IP>:18099"
+important = "A statisztikákat bárki olvashatja, aki eléri a portot. Nyilvánossá tétel előtt állítson be admin jelszót és API-kulcsokat a Maloja beállításaiban. Készítsen biztonsági mentést az adatmappáról. Webes felület: http://<NAS-IP>:18099 DockerEngine szükséges. Nem root felhasználóként (1000) fut. Copyright (c) Maloja contributors."
+
+[pl-pl]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja to samodzielnie hostowany serwer scrobbli muzycznych. Przechowuje Twoją historię słuchania i statystyki, zasilane przez odtwarzacze i scrobblery zgodne z Last.fm. Oprogramowanie open source, licencja GPL-3.0. Wsparcie: https://github.com/krateng/maloja/issues"
+release_note = "1. Pierwszy pakiet TOS 7 dla Maloja 3.2.12, obraz przypięty przez SHA-256.</br>2. Interfejs WWW: http://<NAS-IP>:18099"
+important = "Statystyki może odczytać każdy, kto dotrze do portu. Przed udostępnieniem ustaw w ustawieniach Maloja hasło administratora i klucze API. Zrób kopię zapasową folderu danych. Interfejs WWW: http://<NAS-IP>:18099 Wymaga DockerEngine. Działa jako użytkownik inny niż root (1000). Copyright (c) Maloja contributors."
+
+[tr-tr]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja, kendi kendine barındırılan bir müzik scrobble sunucusudur. Oynatıcılarınızdan ve Last.fm uyumlu scrobbler'lardan gelen dinleme geçmişinizi ve istatistiklerinizi saklar. Açık kaynak yazılım, GPL-3.0 lisansı. Destek: https://github.com/krateng/maloja/issues"
+release_note = "1. Maloja 3.2.12 için ilk TOS 7 paketi; imaj SHA-256 ile sabitlenmiştir.</br>2. Web arayüzü: http://<NAS-IP>:18099"
+important = "İstatistikleri bağlantı noktasına erişen herkes okuyabilir. Dışarıya açmadan önce Maloja ayarlarında yönetici parolası ve API anahtarları belirleyin. Veri klasörünü yedekleyin. Web arayüzü: http://<NAS-IP>:18099 DockerEngine gerekir. Root olmayan kullanıcıyla (1000) çalışır. Copyright (c) Maloja contributors."
+
+[ru-ru]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja — самостоятельно размещаемый сервер скроблов музыки. Хранит вашу историю прослушиваний и статистику, получая данные от плееров и Last.fm-совместимых скроблеров. Программное обеспечение с открытым исходным кодом, лицензия GPL-3.0. Поддержка: https://github.com/krateng/maloja/issues"
+release_note = "1. Первый пакет TOS 7 для Maloja 3.2.12, образ закреплён по SHA-256.</br>2. Веб-интерфейс: http://<NAS-IP>:18099"
+important = "Статистику может прочитать любой, кто достучится до порта. Перед открытием доступа задайте в настройках Maloja пароль администратора и ключи API. Делайте резервную копию папки данных. Веб-интерфейс: http://<NAS-IP>:18099 Требуется DockerEngine. Работает от пользователя без прав root (1000). Copyright (c) Maloja contributors."
+
+[pt-pt]
+name = "Maloja"
+auth = "Venel"
+descript = "O Maloja é um servidor de scrobbles musicais auto-alojado. Guarda o seu histórico de audição e as estatísticas, alimentados pelos seus leitores e por scrobblers compatíveis com o Last.fm. Software de código aberto, licença GPL-3.0. Suporte: https://github.com/krateng/maloja/issues"
+release_note = "1. Primeiro pacote TOS 7 de Maloja 3.2.12, imagem fixada por SHA-256.</br>2. Interface web: http://<NAS-IP>:18099"
+important = "As estatísticas são legíveis por quem alcançar a porta. Defina uma palavra-passe de administrador e chaves de API nas definições do Maloja antes de a expor. Faça cópia de segurança da pasta de dados. Interface web: http://<NAS-IP>:18099 Requer DockerEngine. Executa-se como utilizador não root (1000). Copyright (c) Maloja contributors."
+
+[cs-cz]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. Open source software, licence GPL-3.0. Podpora: https://github.com/krateng/maloja/issues"
+release_note = "1. První balíček TOS 7 pro Maloja 3.2.12, image je připnut pomocí SHA-256.</br>2. Webové rozhraní: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. Webové rozhraní: http://<NAS-IP>:18099 Vyžaduje DockerEngine. Běží pod uživatelem bez práv root (1000). Copyright (c) Maloja contributors."
+
+[da-dk]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. Open source-software, licens GPL-3.0. Support: https://github.com/krateng/maloja/issues"
+release_note = "1. Første TOS 7-pakke til Maloja 3.2.12, image fastlåst med SHA-256.</br>2. Webgrænseflade: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. Webgrænseflade: http://<NAS-IP>:18099 Kræver DockerEngine. Kører som bruger uden root (1000). Copyright (c) Maloja contributors."
+
+[nl-nl]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. Opensourcesoftware, licentie GPL-3.0. Ondersteuning: https://github.com/krateng/maloja/issues"
+release_note = "1. Eerste TOS 7-pakket van Maloja 3.2.12, image vastgezet met SHA-256.</br>2. Webinterface: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. Webinterface: http://<NAS-IP>:18099 Vereist DockerEngine. Draait als gebruiker zonder root (1000). Copyright (c) Maloja contributors."
+
+[nb-no]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. Åpen kildekode, lisens GPL-3.0. Støtte: https://github.com/krateng/maloja/issues"
+release_note = "1. Første TOS 7-pakke for Maloja 3.2.12, imaget er festet med SHA-256.</br>2. Nettgrensesnitt: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. Nettgrensesnitt: http://<NAS-IP>:18099 Krever DockerEngine. Kjører som bruker uten root (1000). Copyright (c) Maloja contributors."
+
+[sv-se]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. Programvara med öppen källkod, licens GPL-3.0. Support: https://github.com/krateng/maloja/issues"
+release_note = "1. Första TOS 7-paketet för Maloja 3.2.12, avbilden är fastlåst med SHA-256.</br>2. Webbgränssnitt: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. Webbgränssnitt: http://<NAS-IP>:18099 Kräver DockerEngine. Körs som icke-root-användare (1000). Copyright (c) Maloja contributors."
+
+[el-gr]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. Λογισμικό ανοικτού κώδικα, άδεια GPL-3.0. Υποστήριξη: https://github.com/krateng/maloja/issues"
+release_note = "1. Πρώτο πακέτο TOS 7 για το Maloja 3.2.12, η εικόνα είναι καρφωμένη με SHA-256.</br>2. Διεπαφή ιστού: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. Διεπαφή ιστού: http://<NAS-IP>:18099 Απαιτεί DockerEngine. Εκτελείται ως χρήστης χωρίς root (1000). Copyright (c) Maloja contributors."
+
+[ro-ro]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. Software open source, licență GPL-3.0. Asistență: https://github.com/krateng/maloja/issues"
+release_note = "1. Primul pachet TOS 7 pentru Maloja 3.2.12, imaginea este fixată prin SHA-256.</br>2. Interfață web: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. Interfață web: http://<NAS-IP>:18099 Necesită DockerEngine. Rulează ca utilizator non-root (1000). Copyright (c) Maloja contributors."
+
+[th-th]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. ซอฟต์แวร์โอเพนซอร์ส ใบอนุญาต GPL-3.0 การสนับสนุน: https://github.com/krateng/maloja/issues"
+release_note = "1. แพ็กเกจ TOS 7 รุ่นแรกของ Maloja 3.2.12 อิมเมจถูกตรึงด้วย SHA-256</br>2. เว็บอินเทอร์เฟซ: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. เว็บอินเทอร์เฟซ: http://<NAS-IP>:18099 ต้องใช้ DockerEngine ทำงานด้วยผู้ใช้ที่ไม่ใช่ root (UID 1000) Copyright (c) Maloja contributors."
+
+[vi-vn]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. Phần mềm mã nguồn mở, giấy phép GPL-3.0. Hỗ trợ: https://github.com/krateng/maloja/issues"
+release_note = "1. Gói TOS 7 đầu tiên của Maloja 3.2.12, image được cố định bằng SHA-256.</br>2. Giao diện web: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. Giao diện web: http://<NAS-IP>:18099 Yêu cầu DockerEngine. Chạy bằng người dùng không phải root (1000). Copyright (c) Maloja contributors."
+
+[id-id]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. Perangkat lunak sumber terbuka, lisensi GPL-3.0. Dukungan: https://github.com/krateng/maloja/issues"
+release_note = "1. Paket TOS 7 pertama untuk Maloja 3.2.12, image dikunci dengan SHA-256.</br>2. Antarmuka web: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. Antarmuka web: http://<NAS-IP>:18099 Memerlukan DockerEngine. Berjalan sebagai pengguna non-root (1000). Copyright (c) Maloja contributors."
+
+[ar-sa]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. برنامج مفتوح المصدر بترخيص GPL-3.0. الدعم: https://github.com/krateng/maloja/issues"
+release_note = "1. أول حزمة TOS 7 لـ Maloja 3.2.12، والصورة مثبّتة بـ SHA-256.</br>2. واجهة الويب: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. واجهة الويب: http://<NAS-IP>:18099 يتطلب DockerEngine. يعمل بمستخدم غير root (1000). Copyright (c) Maloja contributors."
+
+[he-il]
+name = "Maloja"
+auth = "Venel"
+descript = "Maloja is a self-hosted music scrobble server. It keeps your own listening history and statistics, fed by your players and by Last.fm-compatible scrobblers. תוכנה בקוד פתוח, רישיון GPL-3.0. תמיכה: https://github.com/krateng/maloja/issues"
+release_note = "1. חבילת TOS 7 ראשונה של Maloja 3.2.12, התמונה מקובעת באמצעות SHA-256.</br>2. ממשק אינטרנט: http://<NAS-IP>:18099"
+important = "Statistics are readable by anyone who can reach the port. Set an admin password and API keys in the Maloja settings before exposing it. Back up the data folder. ממשק אינטרנט: http://<NAS-IP>:18099 דורש DockerEngine. פועל כמשתמש שאינו root (1000). Copyright (c) Maloja contributors."

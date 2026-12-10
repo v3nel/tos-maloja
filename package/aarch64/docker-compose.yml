@@ -1,0 +1,54 @@
+# Maloja for TOS 7. Self-hosted music scrobble server (listening history and stats).
+# The image starts an s6 init as root, which TOS forbids. This Compose bypasses it
+# and runs the same command as the init service (python -m maloja run) as UID 1000.
+# Open http://<NAS-IP>:18099. Stats are readable by anyone who can reach the port:
+# set an admin password and API keys in the Maloja settings before exposing it.
+# Timezone is not set. Chapter 9: the container reads the NAS host timezone.
+# Guide chapter 9: no comments inside the volumes or ports sequences.
+
+version: "3.8"
+
+services:
+  maloja:
+    image: krateng/maloja:3.2.12@sha256:91f80ca61d6d0929eb5ee201de0a8905d63a2d45a2093c71cf697ca4659418dc
+    container_name: maloja
+    restart: unless-stopped
+    user: "1000:1000"
+    entrypoint: ["/venv/bin/python"]
+    command: ["-m", "maloja", "run"]
+    working_dir: /usr/src/app
+    ports:
+      - "18099:42010"
+    volumes:
+      - ./data:/data
+    environment:
+      - MALOJA_DATA_DIRECTORY=/data
+      - MALOJA_SKIP_SETUP=yes
+      - MALOJA_CONTAINER=yes
+      - MALOJA_HOST=0.0.0.0
+      - HOME=/tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:42010/apis/mlj_1/serverinfo"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+
+x-app-meta:
+  web:
+    port: 18099
+    protocol: http
