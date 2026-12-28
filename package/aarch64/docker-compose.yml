@@ -8,7 +8,7 @@ version: "3.8"
 
 services:
   maloja:
-    image: krateng/maloja:3.2.12@sha256:91f80ca61d6d0929eb5ee201de0a8905d63a2d45a2093c71cf697ca4659418dc
+    image: krateng/maloja:3.2.13@sha256:6b5905e390382716611063c9bc7ba33fa632aaf543e6b3570b3eed4c06eef07f
     container_name: maloja
     restart: unless-stopped
     user: "1000:1000"
