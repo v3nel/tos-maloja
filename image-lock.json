@@ -2,7 +2,7 @@
   "app_id": "maloja",
   "repository": "krateng/maloja",
   "tag": "3.2.12",
-  "version": "3.2.12",
+  "version": "3.2.13",
   "revision": "",
   "license": "GPL-3.0",
   "copyright": "Copyright Maloja contributors",
@@ -27,5 +27,6 @@
       "oci_architecture": "arm64",
       "manifest_digest": "sha256:91f80ca61d6d0929eb5ee201de0a8905d63a2d45a2093c71cf697ca4659418dc"
     }
-  }
+  },
+  "help_url": "https://v3nel.github.io/tos-maloja/"
 }

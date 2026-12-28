@@ -1,10 +1,8 @@
-# Maloja for TOS 7. Self-hosted music scrobble server (listening history and stats).
-# The image starts an s6 init as root, which TOS forbids. This Compose bypasses it
-# and runs the same command as the init service (python -m maloja run) as UID 1000.
-# Open http://<NAS-IP>:18099. Stats are readable by anyone who can reach the port:
-# set an admin password and API keys in the Maloja settings before exposing it.
-# Timezone is not set. Chapter 9: the container reads the NAS host timezone.
-# Guide chapter 9: no comments inside the volumes or ports sequences.
+# Maloja for TOS 7. Self-hosted music scrobble database.
+# First start silently initializes /data/apikeys.yml and /data/auth/auth.sqlite
+# with umask 077 and chmod 600 so no API key or password is ever printed to logs.
+# Timezone is not set: the container uses the NAS timezone.
+# No comments inside the volumes or ports sequences.
 
 version: "3.8"
 
@@ -14,13 +12,41 @@ services:
     container_name: maloja
     restart: unless-stopped
     user: "1000:1000"
-    entrypoint: ["/venv/bin/python"]
-    command: ["-m", "maloja", "run"]
+    init: true
+    stop_grace_period: 30s
     working_dir: /usr/src/app
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        set -eu
+        umask 077
+        if [ ! -s /data/apikeys.yml ] || [ ! -s /data/auth/auth.sqlite ]; then
+          /venv/bin/python -c '
+        import os, pathlib, secrets
+        from doreah.auth import AuthManager
+        os.makedirs("/data/auth", mode=0o700, exist_ok=True)
+        os.chmod("/data/auth", 0o700)
+        ak = pathlib.Path("/data/apikeys.yml")
+        if not ak.exists() or ak.stat().st_size == 0:
+            key = secrets.token_urlsafe(48)[:64]
+            ak.write_text(f"default: {key}\n", encoding="utf-8")
+            os.chmod(ak, 0o600)
+        db = pathlib.Path("/data/auth/auth.sqlite")
+        if not db.exists() or db.stat().st_size == 0:
+            pw = secrets.token_urlsafe(24)[:24]
+            pwf = pathlib.Path("/data/auth/admin-password")
+            pwf.write_text(pw + "\n", encoding="utf-8")
+            os.chmod(pwf, 0o600)
+            am = AuthManager(singleuser=True, cookieprefix="maloja", dbfile=str(db))
+            am.change_pw("admin", pw)
+            os.chmod(db, 0o600)
+        ' >/dev/null 2>&1
+        fi
+        exec /venv/bin/python -m maloja run
     ports:
       - "18099:42010"
     volumes:
-      - ./data:/data
+      - /Volume1/DockerAppData/maloja/data:/data
     environment:
       - MALOJA_DATA_DIRECTORY=/data
       - MALOJA_SKIP_SETUP=yes
